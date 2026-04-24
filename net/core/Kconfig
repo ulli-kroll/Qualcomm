@@ -1,0 +1,8 @@
+#
+# Core configuration
+#
+
+config NET_CORE_GRO_GSO_DISABLE
+	bool "Disable Gro and Gso Feature"
+	bool
+	default y

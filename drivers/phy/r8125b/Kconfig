@@ -1,0 +1,51 @@
+# SPDX-License-Identifier: GPL-2.0-only
+#
+# Phy drivers for Realtek 8125B
+#
+config REALTEK_8125B_PCIE_PHY
+	tristate "Realtek 8125B PCIE PHY driver"
+	default y
+	help
+	  Enable this to support Realtek 8125B PCIE PHY.
+
+config R8125_ENABLE_REALWOW_SUPPORT
+	tristate "Realtek 8125B PCIE PHY driver support realwow"
+	default n
+	help
+	  Enable this to support REALWOW.
+
+config R8125_ENABLE_RSS_SUPPORT
+	tristate "Realtek 8125B PCIE PHY driver support rss"
+	default n
+	help
+	  Enable this to support PTP.
+
+config R8125_ENABLE_PTP_SUPPORT
+	tristate "Realtek 8125B PCIE PHY driver support ptp"
+	default n
+	help
+	  Enable this to support PTP.
+
+config R8125_ENABLE_LIB_SUPPORT
+	tristate "Realtek 8125B PCIE PHY driver support lib"
+	default n
+	help
+	  Enable this to support LIB.
+
+config R8125_ENABLE_USE_FIRMWARE_FILE
+	tristate "Realtek 8125B PCIE PHY driver use fireware file"
+	default n
+	help
+	  Enable this to use firmware file.
+
+config R8125_ENABLE_DASH_SUPPORT
+        tristate "Realtek 8125B PCIE PHY driver dash support"
+        default n
+        help
+          Enable this to support dash.
+
+config R8125_ENABLE_DASH_PRINTER_SUPPORT
+        tristate "Realtek 8125B PCIE PHY driver dash printer support"
+        default n
+        help
+          Enable this to support dash printer.

@@ -1,0 +1,52 @@
+menu "TP-LINK kernel features"
+menuconfig TP_LINK
+	bool "TP-Link private kernel extension"
+	default y
+	help
+		Configuration of overall control. Thus, TP-Link private kernel extension
+		logic that does not follow the GPL specification should depend on it.
+
+config TEST_MODE
+      bool "uboot test_mode option"
+      default n
+      help
+          Say 'y' here if want to enable test_mode option
+
+config MARKEXT
+	bool "Extended mark"
+	default n
+	help
+		Markext field is used as extended mark field defined in struct sk_buff, to support new functions added by ourselves
+
+config PCIE_SLEEP
+      bool "uboot pcie_sleep option"
+      default n
+      help
+          Say 'y' here if want to enable pcie_sleep option
+
+config PPE_PPTP_L2TP_ACCEL
+	bool "TP-Link private PPE PPTP L2TP acceleration"
+	default n
+	help
+		If you say Y here, then the kernel will support PPTP L2TP hw-sw-combined acceleration
+
+config TP_ECM_UDPFRAGMENT_OPTIMIZE
+	bool "UDP fragment optimize"
+	default n
+	help
+		say y to support udp fragmented stream optimize
+
+config EIP196_SUPPORT_IPSEC
+	bool "IPQ53XX ipsec path supported by eip196"
+	depends on ARCH_QCOM
+	default n
+	help
+		If you say Y here, then the ipsec encry/decry path will change to eip196 via sfe.
+
+config TP_MULTI_GMAC_PRO
+	bool "TP-Link Multi Gmac Product"
+	depends on ARCH_QCOM
+	default n
+
+endmenu
+
