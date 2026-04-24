@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: GPL-2.0
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-emulation.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-emulation-fbc.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-emulation-ssoc.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-al02-c4.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-al02-c11.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE65_1_0_0.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE85_1_0_0.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE85_1_0_0-2.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE85_1_0_0-4.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE85_1_0_0-sp2_2.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE85_1_0_0-sp2_4.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE95_1_0_0.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE850_1_0_0.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE85_2_0_0.dtb
+dtb-$(CONFIG_ARCH_QCOM)	+= ipq9574-BE75_1_0_0.dtb

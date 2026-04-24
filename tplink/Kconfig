@@ -1,0 +1,14 @@
+menu "TP-LINK kernel features"
+config TEST_MODE
+      bool "uboot test_mode option"
+      default n
+      help
+          Say 'y' here if want to enable test_mode option
+
+config PCIE_SLEEP
+      bool "uboot pcie_sleep option"
+      default n
+      help
+          Say 'y' here if want to enable pcie_sleep option
+endmenu
+
